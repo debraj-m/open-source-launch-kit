@@ -5,12 +5,20 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "open-source-launch-kit"
 version = "0.1.0"
-description = "Make any folder launch-ready as an open-source project."
+description = "Make any repository launch-ready in one command."
 readme = "README.md"
 requires-python = ">=3.10"
 license = { file = "LICENSE" }
 authors = [{ name = "Debraj Mukherjee" }]
-keywords = ["cli", "developer-tools", "open-source", "automation"]
+keywords = [
+  "automation",
+  "cli",
+  "developer-tools",
+  "github",
+  "open-source",
+  "project-template",
+  "repository",
+]
 classifiers = [
   "Development Status :: 3 - Alpha",
   "Environment :: Console",
